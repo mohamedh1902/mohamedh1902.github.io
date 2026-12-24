@@ -1,0 +1,17 @@
+Food database files in this folder (built 2026-12-16 by scripts/fooddb/build.mjs)
+
+branded-*.tsv: products from Open Food Facts (https://world.openfoodfacts.org), (c) Open Food Facts
+contributors. Made available under the Open Database License (ODbL) v1.0,
+https://opendatacommons.org/licenses/odbl/1-0/ . Individual contents are under the Database Contents
+License (DbCL) v1.0. This extract (UK products, quality-checked, de-duplicated) is a derivative database
+and is offered under the same ODbL v1.0 licence.
+
+generic-*.tsv and portions.*.json: USDA FoodData Central (Foundation Foods, SR Legacy, FNDDS),
+U.S. Department of Agriculture, Agricultural Research Service, https://fdc.nal.usda.gov . Public domain
+(CC0 1.0).
+
+The UK CoFID 2021 foods bundled in the app code contain public sector information licensed under the
+Open Government Licence v3.0.
+
+restaurants-*.tsv: nutrition facts published by each restaurant chain for its UK menu, collected December
+2026 by scripts/restaurants. Names belong to their owners, who have not endorsed this app.

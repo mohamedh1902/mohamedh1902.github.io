@@ -1,0 +1,70 @@
+{
+ "version": "f94aac88af",
+ "built": "2026-12-16",
+ "fields": [
+  "id",
+  "name",
+  "brand",
+  "src",
+  "kcal",
+  "protein",
+  "carbs",
+  "fat",
+  "fibre",
+  "sugar",
+  "satFat",
+  "salt",
+  "servings",
+  "barcode",
+  "basis",
+  "pop"
+ ],
+ "shards": [
+  {
+   "file": "generic-1.1b88ee3fd6.tsv",
+   "kind": "generic",
+   "count": 8267,
+   "source": "USDA FoodData Central"
+  },
+  {
+   "file": "branded-1.8aa0f343f7.tsv",
+   "kind": "branded",
+   "count": 36041,
+   "source": "Open Food Facts (UK)"
+  },
+  {
+   "file": "branded-2.7fc531a897.tsv",
+   "kind": "branded",
+   "count": 36041,
+   "source": "Open Food Facts (UK)"
+  },
+  {
+   "file": "branded-3.50899fdf9d.tsv",
+   "kind": "branded",
+   "count": 36041,
+   "source": "Open Food Facts (UK)"
+  },
+  {
+   "file": "branded-4.c7285a2610.tsv",
+   "kind": "branded",
+   "count": 36039,
+   "source": "Open Food Facts (UK)"
+  },
+  {
+   "file": "restaurants-78edf69392.tsv",
+   "kind": "restaurant",
+   "count": 6412,
+   "source": "UK restaurant chains (published nutrition)"
+  }
+ ],
+ "portions": "portions.75fe05e494.json",
+ "counts": {
+  "bundledGeneric": 6670,
+  "bundledCofid": 1359,
+  "bundledSr": 5311,
+  "addedGeneric": 8267,
+  "branded": 144162,
+  "total": 165511,
+  "restaurant": 6412
+ }
+}
