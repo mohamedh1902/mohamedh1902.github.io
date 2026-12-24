@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/web-DvOW7DUx.js","assets/index-D6PqcVHn.js","assets/index-jaTlkaJq.css"])))=>i.map(i=>d[i]);
+import{Wr as e,qr as t}from"./index-D6PqcVHn.js";var n=t(`Health`,{web:()=>e(()=>import(`./web-DvOW7DUx.js`).then(e=>new e.HealthWeb),__vite__mapDeps([0,1,2]))});export{n as Health};
